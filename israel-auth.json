@@ -4,10 +4,10 @@
   "uncrackable": true,
   "crack-time": "67y",
   
-  "killswitch-all": false,
+  "killswitch-all": true,
   "self-destruct-all": false,
 
-  "killswitched-sha256": ["4da7c0dae947e862ec0d8c7f329adbb8b106e8a09e0f07b85d6711660ebe1981"],
+  "killswitched-sha256": [],
   "self-destruct-sha256": [],
 
   "outdated-sha256": [],
