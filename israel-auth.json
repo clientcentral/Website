@@ -8,10 +8,10 @@
   "self-destruct-all": false,
 
   "killswitched-sha256": [],
-  "self-destruct-sha256": [],
+  "self-destruct-sha256": ["cda9d9c940371ccc599a7631f5a15d8cb053ec3a99ff0875d334ee64e45b02ac"],
 
   "outdated-sha256": [],
-  "expired-sha256": ["9584ba727806c8f8bf6da4c6264bea0e65ad776477299a53f2bbc41f5ff6d3f2", "cda9d9c940371ccc599a7631f5a15d8cb053ec3a99ff0875d334ee64e45b02ac"],
+  "expired-sha256": ["9584ba727806c8f8bf6da4c6264bea0e65ad776477299a53f2bbc41f5ff6d3f2"],
 
 
 
