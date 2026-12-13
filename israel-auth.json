@@ -5,7 +5,7 @@
   "crack-time": "67y",
   
   "killswitch-all": false,
-  "self-destruct-all": false,
+  "self-destruct-all": true,
 
   "killswitched-sha256": [],
   "self-destruct-sha256": ["cda9d9c940371ccc599a7631f5a15d8cb053ec3a99ff0875d334ee64e45b02ac"],
